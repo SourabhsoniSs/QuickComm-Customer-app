@@ -43,4 +43,4 @@ example
 /android
 
 # machine-specific backend URL (see .env.example)
-.env
+config.bat
